@@ -26,3 +26,19 @@ button {
     border-radius: 2px;
     margin: 2px 0;
 }
+
+.disabled {
+    pointer-events: none;
+    color: #6d967f;
+    background: #d4be84;
+}
+
+.chips-win {
+    color: goldenrod;
+    font-weight: bold;
+}
+
+.chips-loss {
+    color: #920202;
+    font-weight: bold;
+}
